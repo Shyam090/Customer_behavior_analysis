@@ -1,91 +1,83 @@
-# 🛍️ Customer Shopping Behaviour Analysis
+# Customer Shopping Behaviour Analysis
 
-## 📌 Overview
+A data analytics project exploring customer purchasing patterns, spending behaviour, discounts, product categories, and customer demographics.
 
-Customer Shopping Behaviour Analysis is an end-to-end data analytics project that analyzes customer purchasing patterns, spending behaviour, discounts, product categories, and customer demographics.
+## Project at a glance
 
-The project covers the complete analytics workflow:
+The goal is to turn retail transaction data into useful business insights that can support decisions around customer behaviour, product categories, promotions, and purchasing trends.
 
-- Loading and exploring data using Python
-- Data cleaning and preprocessing
-- Exploratory Data Analysis (EDA)
-- SQL analysis using PostgreSQL
-- Interactive Power BI dashboard
-- Analytical report
-- Project presentation using Gamma
+## Repository contents
 
-The goal of this project is to convert raw customer data into meaningful business insights that can support better decision-making.
+| File | Description |
+|---|---|
+| [customer_shopping_behavior.csv](./customer_shopping_behavior.csv) | Dataset used for the analysis |
+| [Customer_beheviour.pbix](./Customer_beheviour.pbix) | Power BI report/dashboard |
+| [LICENSE](./LICENSE) | Repository license |
 
----
+## Dataset
 
-## 📊 Dataset
+The dataset contains customer and purchase attributes, including:
 
-The project uses a customer shopping behaviour dataset containing information about:
+- Customer ID, age, and gender
+- Item purchased, category, size, colour, and season
+- Purchase amount, location, and review rating
+- Subscription status and previous purchases
+- Shipping type, discount, promo code, and payment method
+- Frequency of purchases
 
-- Customer ID
-- Age
-- Gender
-- Item Purchased
-- Category
-- Purchase Amount
-- Location
-- Size
-- Color
-- Season
-- Review Rating
-- Subscription Status
-- Shipping Type
-- Discount Applied
-- Promo Code Used
-- Previous Purchases
-- Payment Method
-- Frequency of Purchases
+## Analytics workflow
 
----
+The documented project workflow is:
 
-## 🛠️ Tools & Technologies
-
-### Programming & Data Analysis
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
-
-### Database & SQL
-- PostgreSQL
-- SQL
-- SQLAlchemy
-- Psycopg2
-
-### Visualization
-- Microsoft Power BI
-
-### Documentation & Presentation
-- Gamma
-- Microsoft PowerPoint
-- GitHub
-
----
-
-## 🔄 Project Workflow
+1. Load and inspect the raw customer shopping dataset.
+2. Clean data and prepare fields for analysis.
+3. Perform exploratory data analysis (EDA).
+4. Explore customer, product, purchase, and promotion patterns.
+5. Use SQL/PostgreSQL for analytical questions.
+6. Present findings in an interactive Power BI dashboard.
 
 ```text
-Raw Dataset
-     ↓
-Python Data Loading
-     ↓
-Data Cleaning
-     ↓
+Customer Dataset
+      |
+      v
+Data Understanding & Cleaning
+      |
+      v
 Exploratory Data Analysis
-     ↓
-PostgreSQL Database
-     ↓
-SQL Queries & Analysis
-     ↓
+      |
+      v
+SQL Analysis
+      |
+      v
 Power BI Dashboard
-     ↓
+      |
+      v
 Business Insights
-     ↓
-Report & Presentation
+```
+
+## Tools and technologies
+
+- **Python:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn, Power BI
+- **Database:** SQL, PostgreSQL
+- **Environment:** Jupyter Notebook
+- **Version control:** Git and GitHub
+
+## Dashboard
+
+Open the [Power BI dashboard file](./Customer_beheviour.pbix) in Power BI Desktop.
+
+## Notes
+
+The repository currently contains the CSV dataset and Power BI file. The Python notebook and SQL query files described in the workflow are not currently included; add those source files to make the analysis fully reproducible.
+
+## Future improvements
+
+- Add the Python EDA notebook and SQL scripts.
+- Document key findings with charts and quantified insights.
+- Add dashboard screenshots for a quick preview.
+- Include environment/dependency instructions for reproducibility.
+
+---
+
+Built as a practical data analytics project.
